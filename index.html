@@ -397,7 +397,7 @@ let li = 0;
 G.msgs.forEach((m, i) => {
   const d = document.createElement('div');
   d.className = 'letter' + (i === 0 ? ' on' : '');
-  d.innerHTML = '<div class="n" dir="ltr">' + '٠١٢٣٤٥٦٧٨٩'[i + 1] + ' / ٠' + G.msgs.length + '</div><div class="qm">”</div><p>' + m + '</p>';
+  d.innerHTML = '<div class="n">' + '٠١٢٣٤٥٦٧٨٩'[i + 1] + ' من ' + '٠١٢٣٤٥٦٧٨٩'[G.msgs.length] + '</div><div class="qm">”</div><p>' + m + '</p>';
   letters.appendChild(d);
   const dt = document.createElement('i');
   if (i === 0) dt.className = 'on';
